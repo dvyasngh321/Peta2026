@@ -1,0 +1,31 @@
+.lf { background: #F4FAF8; }
+
+.lf-controls { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.lf-tabs { display: flex; background: #fff; border: 1.5px solid #B7D4CA; border-radius: 999px; padding: 4px; }
+.lf-tabs button { height: 40px; padding: 0 22px; border: 0; border-radius: 999px; background: transparent; color: #006A4E; font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
+.lf-tabs button.active { background: #006A4E; color: #fff; }
+
+.lf-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+
+.lf-card { background: #fff; border: 1px solid #D5E6E0; border-radius: 20px; overflow: hidden; transition: box-shadow .15s; }
+.lf-card:hover { box-shadow: 0 10px 24px rgba(0, 77, 57, .15); }
+.lf-photo { position: relative; height: 190px; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #3E5A50; background: repeating-linear-gradient(135deg, #E3EFEA 0 10px, #EEF6F3 10px 20px); }
+.lf-chip { position: absolute; top: 12px; left: 12px; font-weight: 700; font-size: 12px; letter-spacing: .5px; padding: 4px 12px; border-radius: 999px; }
+.lf-chip.lost { background: #FDE8E4; color: #9B2C1F; }
+.lf-chip.found { background: #DEF3EC; color: #0B5A43; }
+
+.lf-body { padding: 16px 16px 18px; display: flex; flex-direction: column; gap: 4px; }
+.lf-body strong { font-size: 18px; color: #12261F; }
+.lf-body span { font-size: 14px; color: #3E5A50; }
+.lf-place { margin-top: 6px; }
+.lf-body .lf-time { font-size: 13px; color: #5B7369; }
+.lf-seen { margin-top: 12px; height: 44px; border: 1.5px solid #006A4E; border-radius: 999px; color: #006A4E; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+.lf-seen:hover { background: #E6F2EE; }
+
+/* laptops/tablets: 2 per row */
+@media (max-width: 1000px) { .lf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* phones: 1 per row, tabs full width */
+@media (max-width: 560px) {
+  .lf-grid { grid-template-columns: 1fr; }
+  .lf-controls { width: 100%; justify-content: space-between; }
+}

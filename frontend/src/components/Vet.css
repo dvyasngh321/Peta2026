@@ -1,0 +1,40 @@
+.vet { background: #006A4E; color: #fff; padding: 72px 40px; }
+.vet-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+
+/* white text and amber half underline on the green background */
+.vet .section-eyebrow { color: #BFE0D5; }
+.vet .section-title { color: #fff; font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.1; letter-spacing: -1px; margin-top: 12px; }
+.vet .section-title::after { background: #F2A33A; }
+
+.vet-lead { margin: 20px 0 0; font-size: 1.25rem; line-height: 1.5; color: #E3F1EC; max-width: 480px; }
+.vet-perks { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 16px; }
+.vet-perks li { display: flex; align-items: center; gap: 10px; }
+
+/* the white booking card */
+.vet-form { background: #fff; color: #12261F; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px; }
+.vet-form h3 { margin: 0; font-size: 22px; }
+.vet-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.vet-form label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500; }
+.vet-form select, .vet-form input { height: 48px; width: 100%; border: 1.5px solid #B7D4CA; border-radius: 12px; padding: 0 12px; font: inherit; font-size: 15px; color: #12261F; background: #F4FAF8; }
+.vet-form select:focus, .vet-form input:focus { outline: 2px solid #006A4E; }
+
+.vet-submit { height: 52px; border: 0; border-radius: 999px; background: #006A4E; color: #fff; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer; }
+.vet-submit:hover { background: #004D39; }
+
+.vet-msg { margin: 0; min-height: 0; font-size: 14px; color: #0B5A43; background: transparent; }
+.vet-msg:not(:empty) { background: #DEF3EC; border-radius: 12px; padding: 10px 14px; }
+.vet-emergency { margin: 0; text-align: center; font-size: 14px; color: #3E5A50; }
+.vet-emergency a { color: #006A4E; font-weight: 700; text-decoration: none; }
+.vet-emergency a:hover { text-decoration: underline; }
+
+/* tablets: the form goes under the text */
+@media (max-width: 900px) {
+  .vet { padding: 56px 20px; }
+  .vet-grid { grid-template-columns: 1fr; gap: 36px; }
+}
+/* phones: one field per row */
+@media (max-width: 520px) {
+  .vet { padding: 48px 16px; }
+  .vet-fields { grid-template-columns: 1fr; }
+  .vet-form { padding: 22px 18px; }
+}
